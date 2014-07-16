@@ -1,4 +1,3 @@
-Welcome to the sentrifugo wiki!
 ## Sentrifugo
 ### Introduction
 Sentrifugo is an intuitive and easy to use Open Source Human Resource Management Software supported by Sapplica Info Technologies. Designed for flexibility, Sentrifugo is for organizations of different sizes to manage their employee statistics and dynamic data efficiently and effectively. Sentrifugo ideally provides employee self-service, absence management, resource requisition, reports and analytics and other Human resource management tools which can be customized to reflect the unique work flow and processes of an organization. Thus, increasing efficiency of the organization and subsequently integrating and aligning the efforts of HR with the rest of the organization. Sentrifugo is licensed under the terms of GNU General Public License.
@@ -26,14 +25,14 @@ Sentrifugo maintains both activity and user logs which are an important source o
 Sentrifugo allows the administrator to configure the settings that reflect unique workflow to establish and maintain consistency throughout the application. The employee and site configurations contain all the features that are essential for effective human resource management. Site Preferences, on the other hand, handles the default date-time, currency and password formats for the organization. However, only the privileged users of the application can configure the features at any point of time, to meet the current and future needs of the organization.
 #### Shortcuts
 To enable access to important features effortlessly, shortcuts are introduced in Sentrifugo. With Shortcuts:
-•	It is easy to access modules. Hence, saving time by avoiding tiresome navigation through the menus
-•	All the regularly used features of modules can be available in one place
-•	Configuration can be done any time and once configured remains forever
+*It is easy to access modules. Hence, saving time by avoiding tiresome navigation through the menus
+*All the regularly used features of modules can be available in one place
+*Configuration can be done any time and once configured remains forever
 #### Widgets
 With Widgets:
-•	All the regularly used data grids across the menus can be made available at one place
-•	Eligible users can perform add, edit and delete actions on the data records directly from the data grids displayed.
-•	Configuration can be done any time and once configured remains forever
+* All the regularly used data grids across the menus can be made available at one place
+* Eligible users can perform add, edit and delete actions on the data records directly from the data grids displayed.
+*Configuration can be done any time and once configured remains forever
 #### Organization Structure
 Organization Structure determines the information flow between different managerial levels. It provides a clear representation of an organization’s business units and the departments associated with each business unit.
 #### User Management
