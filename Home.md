@@ -56,4 +56,4 @@ User Management enables easy creation and managing of users and gives the flexib
 
 #### Sentrifugo Roadmap 2014
 Sentrifugo uses an approach that leverages the best of current features and the features to come. Sentrifugo roadmap defines the short and long term goals that enrich the working experience of Sentrifugo and each feature is sculpted to fit the unique workflow of the organization. 
-![](https://www.dropbox.com/s/upoowmt1hxewckb/Sentrifugo_Roadmap.jpg)
+![https://www.dropbox.com/s/upoowmt1hxewckb/Sentrifugo_Roadmap.jpg]
