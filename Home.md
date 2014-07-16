@@ -38,15 +38,15 @@ Sentrifugo allows the administrator to configure the settings that reflect uniqu
 
 #### Shortcuts
 To enable access to important features effortlessly, shortcuts are introduced in Sentrifugo. With Shortcuts:
-*It is easy to access modules. Hence, saving time by avoiding tiresome navigation through the menus
-*All the regularly used features of modules can be available in one place
-*Configuration can be done any time and once configured remains forever
+* *It is easy to access modules. Hence, saving time by avoiding tiresome navigation through the menus
+* *All the regularly used features of modules can be available in one place
+* *Configuration can be done any time and once configured remains forever
 
 #### Widgets
 With Widgets:
-* All the regularly used data grids across the menus can be made available at one place
-* Eligible users can perform add, edit and delete actions on the data records directly from the data grids displayed.
-*Configuration can be done any time and once configured remains forever
+* * All the regularly used data grids across the menus can be made available at one place
+* * Eligible users can perform add, edit and delete actions on the data records directly from the data grids displayed
+* *Configuration can be done any time and once configured remains forever
 
 #### Organization Structure
 Organization Structure determines the information flow between different managerial levels. It provides a clear representation of an organization’s business units and the departments associated with each business unit.
